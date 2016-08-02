@@ -1,6 +1,6 @@
 #FAQ
 
-### Q:How do I make sure my code runs in a specific PowerCLI build?
+### Q: How do I make sure my code runs in a specific PowerCLI build?
 
 The preferred way to do is, is by adding a #Requires line at the top of your script
 
@@ -8,7 +8,7 @@ The preferred way to do is, is by adding a #Requires line at the top of your scr
 
 This line will check if the PowerCLI Core module is loaded, and if the loaded module version is at least 6.3 R1.
 
-### Q:How do I write "pretty" PowerShell/PowerCLI code?
+### Q: How do I write "pretty" PowerShell/PowerCLI code?
 
 PowerShell allows a lot of freedom on how you write your code. From the dreadful "one-liners" all the way to "beautiful code", you'll find all kinds on the InterWeb.
 
