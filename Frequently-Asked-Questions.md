@@ -10,6 +10,9 @@ The preferred way to do is, is by adding a #Requires line at the top of your scr
 
 This line will check if the PowerCLI Core module is loaded, and if the loaded module version is at least 6.3 R1.
 
+If the required module is not loaded, the script will fail with a message like this
+
+
 ### Q: How do I write "pretty" PowerShell/PowerCLI code?
 
 PowerShell allows a lot of freedom on how you write your code. From the dreadful "one-liners" all the way to "beautiful code", you'll find all kinds on the InterWeb.
