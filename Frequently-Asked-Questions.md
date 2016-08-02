@@ -1,4 +1,5 @@
 #FAQ
+[[https://github.com/vmware/PowerCLI-Example-Scripts/wiki/Frequently-Asked-Questions#q-how-do-i-make-sure-my-code-runs-in-a-specific-powercli-build]]
 
 ### Q: How do I make sure my code runs in a specific PowerCLI build?
 
