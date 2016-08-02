@@ -1,6 +1,8 @@
 #FAQ
 
 [How do I make sure my code runs with a specific PowerCLI build?](./Frequently-Asked-Questions#q-how-do-i-make-sure-my-code-runs-with-a-specific-powercli-build)
+[How do I write "pretty" PowerShell/PowerCLI code?](./Frequently-Asked-Questions#q-how-do-i-write-pretty-powershellpowercli-code)
+
 
 ### Q: How do I make sure my code runs with a specific PowerCLI build?
 
