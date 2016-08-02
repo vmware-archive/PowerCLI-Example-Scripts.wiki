@@ -4,7 +4,9 @@
 
 The preferred way to do is, is by adding a #Requires line at the top of your script
 
-    #Requires -Modules VMware.VimAutomation.Core, @{ModuleName="VMware.VimAutomation.Core";ModuleVersion="6.3.0.0"}
+<code></code><code>PowerShell
+#Requires -Modules VMware.VimAutomation.Core, @{ModuleName="VMware.VimAutomation.Core";ModuleVersion="6.3.0.0"}
+</code><code></code>
 
 This line will check if the PowerCLI Core module is loaded, and if the loaded module version is at least 6.3 R1.
 
