@@ -1,6 +1,6 @@
 #FAQ
 
-[[./Frequently-Asked-Questions#q-how-do-i-make-sure-my-code-runs-with-a-specific-powercli-build]]
+[How do I make sure my code runs with a specific PowerCLI build?](./Frequently-Asked-Questions#q-how-do-i-make-sure-my-code-runs-with-a-specific-powercli-build)
 
 ### Q: How do I make sure my code runs with a specific PowerCLI build?
 
