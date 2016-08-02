@@ -11,7 +11,7 @@ The preferred way to do is, is by adding a #Requires line at the top of your scr
 This line will check if the PowerCLI Core module is loaded, and if the loaded module version is at least 6.3 R1.
 
 If the required module is not loaded, the script will fail with a message like this
-
+[[Images/requires.png]]
 
 ### Q: How do I write "pretty" PowerShell/PowerCLI code?
 
