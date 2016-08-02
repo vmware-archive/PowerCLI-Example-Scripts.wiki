@@ -14,4 +14,8 @@ This line will check if the PowerCLI Core module is loaded, and if the loaded mo
 
 PowerShell allows a lot of freedom on how you write your code. From the dreadful "one-liners" all the way to "beautiful code", you'll find all kinds on the InterWeb.
 
+```PowerShell
+$var = Get-Service 
+```
+
 In everyone's interest it would be useful to follow, as much as possible, the same, common sense guidelines. One great resource is the [The PowerShell Best Practices and Style Guide](https://github.com/PoshCode/PowerShellPracticeAndStyle)
