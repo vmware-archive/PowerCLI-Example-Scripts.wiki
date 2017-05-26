@@ -76,7 +76,8 @@ can't be true and $resourcePoolObj never have the good value.
 
 
 
-## 2) Error message :
+## 2) AccessGroup
+Error message :
 Exception lors de l'appel de « Desktop_Create » avec « 2 » argument(s) : « ExceptionType : VMware.Hv.MethodFault
 ErrorMessage : Missing value for non-optional field accessGroup »
 Au caractère C:\Program Files\WindowsPowerShell\Modules\VMware.Hv.Helper\VMware.HV.Helper.psm1:4730 : 7
