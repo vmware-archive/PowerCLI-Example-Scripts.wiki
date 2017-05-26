@@ -3,7 +3,8 @@ For begining, thanks to all people who have contributed to the creation of this 
 
 I write this message to explain two problems I've had to create linked clone with .json method and the solution I found to resolve them.
 
-## 1) error message :
+## 1) Resource Pool problem
+error message :
 Command : New-HVPool -Spec "C:\temp\ScriptsVMwareHV\TestpoolLinkedClone.json"
 
 New-HVPool : Failed to create Pool with error: No hostOrCluster found with Name: [Form_Reference]
