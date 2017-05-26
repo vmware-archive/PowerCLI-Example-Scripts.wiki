@@ -18,13 +18,21 @@ Au caractère Ligne:1 : 1
 Extract of .jsoon for ressource pool definition :
 ...
 "VirtualCenterProvisioningData":  {
+
 "datacenter":  "/Name_Of_Datacenter",
+
 "parentVm":  "Name_Of_VM",
+
 "hostOrCluster":  "/Name_Of_Datacenter/host/Name_Of_Cluster",
+
 "resourcePool":  "Form_Reference",
+
 "snapshot":  "reference",
+
 "vmFolder":  "/Name_Of_Datacenter/vm/Name_Of_Folder",
+
 "template":  null
+
 },   
 ...
 
