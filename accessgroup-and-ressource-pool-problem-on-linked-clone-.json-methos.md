@@ -62,7 +62,7 @@ so, the line :
 can't be true and $resourcePoolObj never have the good value.
 
 **Solution :** to resolve this probleme I Replace this line by :
-	$resourcePoolObj = $resourcePoolList.**Children **| Where-Object { ($_.ResourcePoolData.path -eq $resourcePool) -or ($_.ResourcePoolData.name -eq $resourcePool) }
+	$resourcePoolObj = $resourcePoolList.Children| Where-Object { ($_.ResourcePoolData.path -eq $resourcePool) -or ($_.ResourcePoolData.name -eq $resourcePool) }
 
 
 
@@ -104,7 +104,7 @@ The variable $accessGroup takes the value of "accessGroup": in the .json file (i
 in this case, the value of $accessGroup_client.AccessGroup_List($services) is equal to 'Root' and the condition Where-Object { $_.base.name -eq $accessGroup } will never exist.
 
 **Solution :** for this parameter work, I must change the line 4626 like this :
-$ag = $accessGroup_client.AccessGroup_List($services).**Children **| Where-Object { $_.base.name -eq $accessGroup }
+$ag = $accessGroup_client.AccessGroup_List($services).Children| Where-Object { $_.base.name -eq $accessGroup }
 
 
 
