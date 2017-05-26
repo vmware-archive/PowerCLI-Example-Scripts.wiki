@@ -17,6 +17,7 @@ Au caractère Ligne:1 : 1
 [Form_Reference] is the name of my resource pool that I put in the .json file :
 Extract of .jsoon for ressource pool definition :
 ...
+
 "VirtualCenterProvisioningData":  {
 
 "datacenter":  "/Name_Of_Datacenter",
@@ -86,12 +87,19 @@ Au caractère C:\Program Files\WindowsPowerShell\Modules\VMware.Hv.Helper\VMware
 
 in my .json i give a value to accessgroup (this accessgroup is present on view administrator aod user used to create pool is present in this accessgroup) :
 ...
+
 "Base":  {
+
                  "AccessGroup":  "Windows 7",
+
                  "description":  "Test linked clone VMFS6",
+
                  "name":  "TestpoolManFS6-3",
+
                  "displayName":  "Test pool Script VMFS6"
+
              },
+
 ...
 
 The code which concerns thi part is (between line 4624-4630) in VMware.HV.Helper.psm1 :
