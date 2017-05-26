@@ -29,15 +29,25 @@ Extract of .jsoon for ressource pool definition :
 
 The code which concerns thi part is (between line 4826-4836) in VMware.HV.Helper.psm1 :
 4826: if ($resourcePool) {
+
 4827:    $resourcePool_helper = New-Object VMware.Hv.ResourcePoolService
+
 4828:    $resourcePoolList = $resourcePool_helper.ResourcePool_GetResourcePoolTree($services,$vmobject.HostOrCluster)
+
 4829:    $resourcePoolObj = $resourcePoolList | Where-Object { ($_.resourcepooldata.path -eq $resourcePool) -or ($_.resourcepooldata.name -eq $resourcePool) }
+
 4830:    if ($null -eq $resourcePoolObj) {
+
 4831:      throw "No hostOrCluster found with Name: [$resourcePool]"
+
 4832:    }
+
 4833:    $vmObject.ResourcePool = $resourcePoolObj.id
+
 4834:  }
+
 4835:  return $vmObject
+
 4836: 
 }
 
@@ -78,11 +88,16 @@ in my .json i give a value to accessgroup (this accessgroup is present on view a
 The code which concerns thi part is (between line 4624-4630) in VMware.HV.Helper.psm1 :
 
 4624:  if (!$desktopBase) {
+
 4625:      $accessGroup_client = New-Object VMware.Hv.AccessGroupService
+
 4626:      $ag = $accessGroup_client.AccessGroup_List($services) | Where-Object { $_.base.name -eq $accessGroup }
+
 4627:      $desktopSpecObj.base.AccessGroup = $ag.id
 4628:    } else {
+
 4629:      $desktopSpecObj.base = $desktopBase
+
 4630:    }
 
 The variable $accessGroup takes the value of "accessGroup": in the .json file (in my case : "Windows 7").
